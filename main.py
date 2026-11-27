@@ -1,4 +1,4 @@
-LINE = "Unplugged"
+LINE = "Fairweather"
 
 
 def validated_line() -> str:
